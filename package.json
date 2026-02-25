@@ -1,0 +1,26 @@
+{
+  "name": "nextjs-ai-rebuild-benchmark",
+  "version": "0.1.0",
+  "description": "Reproducible Next.js rebuild benchmark for speed, regressions, and infrastructure tradeoffs.",
+  "type": "module",
+  "main": "src/cli.js",
+  "scripts": {
+    "benchmark": "node src/cli.js",
+    "lint": "eslint .",
+    "test": "node --test"
+  },
+  "keywords": [
+    "nextjs",
+    "benchmark",
+    "regression",
+    "performance",
+    "ai-assisted"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@eslint/js": "^9.22.0",
+    "eslint": "^9.22.0"
+  }
+}
+

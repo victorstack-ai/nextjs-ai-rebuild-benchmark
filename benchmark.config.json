@@ -1,0 +1,27 @@
+{
+  "projectDir": "fixtures/basic-next-app",
+  "packageManager": "npm",
+  "runs": 3,
+  "regressionThresholdPct": 15,
+  "profiles": [
+    {
+      "name": "default",
+      "command": "npm run build"
+    },
+    {
+      "name": "turbopack",
+      "command": "npm run build:turbopack"
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "cold-cache",
+      "clearCacheBeforeRun": true
+    },
+    {
+      "name": "warm-cache",
+      "clearCacheBeforeRun": false
+    }
+  ]
+}
+

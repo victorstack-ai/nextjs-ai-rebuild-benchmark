@@ -1,0 +1,6 @@
+node_modules
+bench/*.json
+!bench/.gitkeep
+fixtures/basic-next-app/node_modules
+fixtures/basic-next-app/.next
+
